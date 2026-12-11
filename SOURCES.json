@@ -1,0 +1,137 @@
+{
+  "generated_at": "2026-12-08T10:07:51Z",
+  "repositories": [
+    {
+      "key": "minimax-skills",
+      "repo": "MiniMax-AI/skills",
+      "url": "https://github.com/MiniMax-AI/skills.git",
+      "branch": "main",
+      "origin": "user",
+      "category": "documents-mobile-multimodal",
+      "description": "MiniMax AI skills for documents (docx/pdf/xlsx/pptx), mobile/frontend/fullstack dev, shader, and multimodal tools",
+      "commit": "02853d885acb1abc157477ce00c4d98a8ed14a71",
+      "license": "MIT"
+    },
+    {
+      "key": "mattpocock-skills",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills.git",
+      "branch": "main",
+      "origin": "user",
+      "category": "engineering-workflow",
+      "description": "Engineering workflows, TDD, code review, bug diagnosis, architecture design, spec-driven dev, and productivity skills",
+      "commit": "9169c92c5e536f285f006f878095963b4afc675e",
+      "license": "MIT"
+    },
+    {
+      "key": "anthropics-skills",
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills.git",
+      "branch": "main",
+      "origin": "user",
+      "category": "official-core",
+      "description": "Anthropic public repository for Agent Skills (document suite, frontend-design, webapp-testing, mcp-builder, skill-creator)",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Unspecified (no root LICENSE)"
+    },
+    {
+      "key": "vercel-skills-cli",
+      "repo": "vercel-labs/skills",
+      "url": "https://github.com/vercel-labs/skills.git",
+      "branch": "main",
+      "origin": "user",
+      "category": "discovery-tooling",
+      "description": "The open agent skills CLI tool repository containing find-skills",
+      "commit": "fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b",
+      "license": "MIT"
+    },
+    {
+      "key": "openai-skills",
+      "repo": "openai/skills",
+      "url": "https://github.com/openai/skills.git",
+      "branch": "main",
+      "origin": "user",
+      "category": "official-curated",
+      "description": "OpenAI Codex skills catalog (Figma, Notion, GitHub CI/PR, Playwright, security, deployment, media)",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "license": "Unspecified (no root LICENSE)"
+    },
+    {
+      "key": "google-skills",
+      "repo": "google/skills",
+      "url": "https://github.com/google/skills.git",
+      "branch": "main",
+      "origin": "user",
+      "category": "google-ecosystem",
+      "description": "Official Google Agent Skills for Google Cloud, Vertex AI, Ads, Analytics, Identity, and Developer Knowledge",
+      "commit": "7ed844c6ea4113a9a845657bf83078254a5de22f",
+      "license": "Apache-2.0"
+    },
+    {
+      "key": "vercel-agent-skills",
+      "repo": "vercel-labs/agent-skills",
+      "url": "https://github.com/vercel-labs/agent-skills.git",
+      "branch": "main",
+      "origin": "recommended",
+      "category": "frontend-react-vercel",
+      "description": "Vercel official collection of React, Next.js, composition, React Native, web design, and deployment skills",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "license": "Unspecified (no root LICENSE)"
+    },
+    {
+      "key": "obra-superpowers",
+      "repo": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers.git",
+      "branch": "main",
+      "origin": "recommended",
+      "category": "engineering-methodology",
+      "description": "Disciplined software development workflow skills (brainstorming, planning, TDD, debugging, review, verification)",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "license": "MIT"
+    },
+    {
+      "key": "pbakaus-impeccable",
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable.git",
+      "branch": "main",
+      "origin": "recommended",
+      "category": "ui-design-craft",
+      "description": "Cross-provider design vocabulary and UI polish/critique skills to eliminate AI slop",
+      "commit": "f28c8037d990fc9231c2bf7d80bd5e2bdad246dd",
+      "license": "Apache-2.0"
+    },
+    {
+      "key": "supabase-agent-skills",
+      "repo": "supabase/agent-skills",
+      "url": "https://github.com/supabase/agent-skills.git",
+      "branch": "main",
+      "origin": "recommended",
+      "category": "database-supabase",
+      "description": "Official Supabase and PostgreSQL best-practices agent skills",
+      "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "license": "MIT"
+    },
+    {
+      "key": "cloudflare-skills",
+      "repo": "cloudflare/skills",
+      "url": "https://github.com/cloudflare/skills.git",
+      "branch": "main",
+      "origin": "recommended",
+      "category": "cloud-edge",
+      "description": "Official Cloudflare platform skills for Workers, Durable Objects, D1, R2, KV, and Agents SDK",
+      "commit": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+      "license": "Apache-2.0"
+    },
+    {
+      "key": "trailofbits-skills",
+      "repo": "trailofbits/skills",
+      "url": "https://github.com/trailofbits/skills.git",
+      "branch": "main",
+      "origin": "recommended",
+      "category": "security-audit",
+      "description": "Trail of Bits curated security auditing, static analysis, fuzzing, smart contract, and supply-chain skills",
+      "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
+      "license": "CC-BY-SA-4.0"
+    }
+  ]
+}
