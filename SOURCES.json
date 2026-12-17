@@ -132,6 +132,17 @@
       "description": "Trail of Bits curated security auditing, static analysis, fuzzing, smart contract, and supply-chain skills",
       "commit": "149d7b21f4067765b82e67029730b42d228ef4b4",
       "license": "CC-BY-SA-4.0"
+    },
+    {
+      "key": "leonxlnx-taste-skill",
+      "repo": "leonxlnx/taste-skill",
+      "url": "https://github.com/leonxlnx/taste-skill.git",
+      "branch": "main",
+      "origin": "user",
+      "category": "ui-design-taste",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "license": "MIT"
     }
   ]
 }

@@ -1,14 +1,14 @@
 # CombineSkills 技能总目录（Catalog）
 
-本项目共包含 **471 个全局唯一技能**，分为两层：
-- **核心层 `skills/`（49 个）**：高频通用技能，默认加载，保持上下文轻量。
+本项目共包含 **472 个全局唯一技能**，分为两层：
+- **核心层 `skills/`（50 个）**：高频通用技能，默认加载，保持上下文轻量。
 - **可选扩展包 `packs/`（12 个包，共 422 个）**：按垂直领域/云厂商/生态组织，按需启用。
 
 标注 `[Merged]` 的技能为多仓库深度融合重写版，详情见 [MERGE_NOTES.md](./MERGE_NOTES.md)。
 
 ---
 
-## 一、核心层 `skills/`（49 个）
+## 一、核心层 `skills/`（50 个）
 
 ### 1. 工程开发、规划与调试（19 个）
 | 技能名 | 标签 | 说明与典型触发场景 | 来源 |
@@ -44,10 +44,11 @@
 | [setup-pre-commit](./skills/setup-pre-commit/SKILL.md) | `Tooling` | 配置 Husky + lint-staged (Prettier) + 类型检查与测试钩子 | `mattpocock/skills` |
 | [using-git-worktrees](./skills/using-git-worktrees/SKILL.md) | `Git` | 在独立 Git Worktree 中隔离开展特性开发或并行任务 | `obra/superpowers` |
 
-### 3. 前端、UI 与全栈开发（8 个）
+### 3. 前端、UI 与全栈开发（9 个）
 | 技能名 | 标签 | 说明与典型触发场景 | 来源 |
 | :--- | :--- | :--- | :--- |
 | [composition-patterns](./skills/composition-patterns/SKILL.md) | `React` | 可扩展的 React 组合组件模式，消除布尔 Props 膨胀 | `vercel-labs/agent-skills` |
+| [design-taste-frontend](./skills/design-taste-frontend/SKILL.md) | `UI/Design` | tasteskill 2.5.1 反 AI 模板感前端设计技能，含审美定调、视觉参考、动效与真实浏览器检查门禁 | `leonxlnx/taste-skill` |
 | [frontend-design](./skills/frontend-design/SKILL.md) | `[Merged]` | 高审美 Web UI 设计、动效与无障碍 UX 审查，消除 AI 模板感 | `anthropics` + `MiniMax` + `vercel` + `impeccable` + `design.md` + `demolab` |
 | [fullstack-dev](./skills/fullstack-dev/SKILL.md) | `Fullstack` | 前后端一体化架构、REST API、鉴权、SSE/WS 与生产加固 | `MiniMax-AI/skills` |
 | [react-best-practices](./skills/react-best-practices/SKILL.md) | `React/Next` | Vercel 官方 React / Next.js 性能优化与包体精简准则 | `vercel-labs/agent-skills` |

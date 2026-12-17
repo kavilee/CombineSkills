@@ -1,6 +1,6 @@
 # Third-Party Notices & License Attributions
 
-`CombineSkills` consolidates and synthesizes Agent Skills from 12 upstream open-source and official repositories. All upstream copyrights, license texts, and attributions are preserved below and inside individual skill directories where applicable.
+`CombineSkills` consolidates and synthesizes Agent Skills from 13 upstream open-source and official repositories. All upstream copyrights, license texts, and attributions are preserved below and inside individual skill directories where applicable.
 
 > [!IMPORTANT]
 > Different upstream repositories and even individual skills within a repository carry different licenses (including **Apache-2.0**, **MIT**, **CC-BY-SA-4.0**, and **Figma Developer Terms**). Check the table below before redistributing or modifying specific packs.
@@ -23,6 +23,7 @@
 | `supabase/agent-skills` | https://github.com/supabase/agent-skills | **MIT** (Copyright 2026 Supabase) | Supabase platform & PostgreSQL best-practices skills. |
 | `cloudflare/skills` | https://github.com/cloudflare/skills | **Apache-2.0** | Cloudflare Workers, Durable Objects, Agents SDK, Wrangler, and `web-perf`. |
 | `trailofbits/skills` | https://github.com/trailofbits/skills | **CC-BY-SA-4.0** (Attribution-ShareAlike 4.0 International) | Security auditing, Trailmark, CodeQL/Semgrep, fuzzing, and smart-contract scanners. |
+| `leonxlnx/taste-skill` | https://github.com/leonxlnx/taste-skill | **MIT** | `design-taste-frontend` (tasteskill 2.5.1) anti-slop frontend design skill and browser finish gate. |
 | `google-labs-code/design.md` | https://github.com/google-labs-code/design.md | **Apache-2.0** | `DESIGN.md` format specification, design philosophy, and CLI linting reference distilled into `skills/frontend-design/references/design-md-spec.md`. |
 | `google-gemini/demolab` | https://github.com/google-gemini/demolab | **Apache-2.0** | Typography discipline (`gemini-frontend-design`) and 4K 2.5D parallax workflow (`nano-banana-parallax`) adapted into `skills/frontend-design/`. |
 | `ArcadeAI/blueprint-mcp` | https://github.com/ArcadeAI/blueprint-mcp | Unspecified (concept/prompt-pattern inspiration only; no upstream code copied) | Layered architecture & learning-card prompt patterns distilled into `skills/architecture-diagram/`; async job lifecycle reference in `skills/mcp-builder/`. |
